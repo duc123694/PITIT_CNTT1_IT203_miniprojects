@@ -27,7 +27,7 @@ public class Main {
                     System.out.println("Thoát chương trình.");
                     return;
                 default:
-                    System.out.println("Chức năng không hợp lệ!");
+                    System.out.println("Chức năng k hợp lệ");
             }
         }
     }
@@ -62,7 +62,7 @@ public class Main {
 
     static void displayStudents() {
         if (students.isEmpty()) {
-            System.out.println("Danh sách rỗng!");
+            System.out.println("Danh sách rỗng");
             return;
         }
         System.out.println("Danh sách sinh viên:");
@@ -88,3 +88,4 @@ public class Main {
     }
 
 }
+
